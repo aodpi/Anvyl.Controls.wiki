@@ -1,0 +1,1 @@
+Loader displaying indeterminate progress
